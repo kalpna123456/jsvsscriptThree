@@ -1,0 +1,235 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #1e1e2f 0%, #2a2a40 100%);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+    font-size: 2.5rem;
+    letter-spacing: 2px;
+    margin-bottom: 25px;
+    text-transform: uppercase;
+    background: linear-gradient(to right, #ff9a9e, #fad0c4, #a18cd1);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    width: 100%;
+    gap: 30px;
+}
+
+/* Teeno Main Panels (Left, Center, Right) */
+.game-main,
+.center,
+.show-main {
+    width: 360px;
+    height: 420px;
+}
+
+.game-box,
+.center-box,
+.show-box {
+    width: 100%;
+    height: 100%;
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    border-radius: 24px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4);
+    padding: 20px;
+}
+
+/* Left Panel Boxes Grid */
+.game-box {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.game-box-one,
+.game-box-two,
+.game-box-three,
+.game-box-four {
+    width: 145px;
+    height: 145px;
+}
+
+/* Individual Colored Boxes */
+.one,
+.two,
+.three,
+.four {
+    width: 100%;
+    height: 100%;
+    border: 2px solid rgba(255, 255, 255, 0.25);
+    border-radius: 20px;
+    font-weight: 700;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 28px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
+    cursor: pointer;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+    user-select: none;
+}
+
+.one:hover,
+.two:hover,
+.three:hover,
+.four:hover {
+    transform: translateY(-5px) scale(1.03);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.5);
+}
+
+.one {
+    background-color: #2563eb;
+    color: white;
+}
+
+.two {
+    background-color: #eab308;
+    color: #111827;
+}
+
+.three {
+    background-color: #16a34a;
+    color: white;
+}
+
+.four {
+    background-color: #dc2626;
+    color: white;
+}
+
+/* Center Panel */
+.center-box {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    padding: 35px 20px;
+}
+
+#center {
+    width: 160px;
+    height: 160px;
+    border: 2px dashed rgba(255, 255, 255, 0.3);
+    border-radius: 22px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: rgba(0, 0, 0, 0.15);
+}
+
+/* Add & Delete Buttons */
+#Add,
+.center-box button {
+    padding: 14px 28px !important;
+    border-radius: 12px !important;
+    font-size: 16px;
+    letter-spacing: 0.5px;
+    margin: 0 6px;
+    transition: transform 0.2s ease, opacity 0.2s ease;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+#Add:hover,
+.center-box button:hover {
+    transform: translateY(-2px);
+    opacity: 0.9;
+}
+
+/* Right Control Panel */
+.show-box {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+}
+
+.show-box-inside {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.show-box-inside h3 {
+    color: #e2e8f0;
+    font-size: 17px;
+    font-weight: 600;
+    margin-bottom: 10px;
+    letter-spacing: 0.5px;
+}
+
+.show-box-button {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.show-box-button button {
+    border: 2px solid rgba(255, 255, 255, 0.2);
+    border-radius: 10px;
+    padding: 10px 16px;
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+}
+
+.show-box-button button:hover {
+    transform: scale(1.08);
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.4);
+}
+
+/* Background Color Buttons */
+.show-box-btn-red {
+    background-color: #dc2626;
+}
+
+.show-box-btn-blue {
+    background-color: #2563eb;
+}
+
+.show-box-btn-yellow {
+    background-color: #eab308;
+    color: #111827 !important; /* Yellow par dark text taake saaf dikhe */
+}
+
+.show-box-btn-green {
+    background-color: #16a34a;
+}
+
+/* Text Color Swatch Buttons */
+#color-black,
+#color-white {
+    width: 45px;
+    height: 45px;
+    padding: 0 !important;
+    border-radius: 50% !important;
+    border: 3px solid rgba(255, 255, 255, 0.4) !important;
+}

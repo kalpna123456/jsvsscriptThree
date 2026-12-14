@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jvascript three task</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <h1>Game Box</h1>
+    <section>
+       <div class="game-main">
+         <div class="game-box" id="game-box">
+    <div class="game-box-one"> <div class="one" id="main-btn-one">One</div></div>
+   <div class="game-box-two">  <div class="two" id="main-btn-two">Two</div></div>
+   <div class="game-box-three">  <div class="three" id="main-btn-three">Three</div></div>
+     <div class="game-box-four"><div class="four" id="main-btn-four">Four</div></div>
+        </div>
+       </div>
+       <!-- center -->
+        <div class="center">
+              
+            <div class="center-box" style="display: flex;justify-content: center;align-items: center;flex-direction: column;">
+                <div id="center"></div>
+             <div>
+                    <button style="padding: 20px 20px;background-color: black;border-radius: 10px;border: none;color: white;font-weight: bold;cursor: pointer;" id="Add">Add</button>
+                  <button style="padding: 20px 20px;background-color: red;border-radius: 10px;border: none;color: white;font-weight: bold;cursor: pointer;" onclick="deleteItem(this)">Delete</button>
+             </div>
+            </div>
+       
+        </div>
+
+       <div class="show-main">
+         <div class="show-box">
+ <!-- bg color change -->
+  <div class="show-box-inside">
+      <h3>Background color change</h3>
+
+ <div class="show-box-button">
+    <button class="show-box-btn-red" id="bg-red">Red</button>
+    <button class="show-box-btn-blue" id="bg-blue">Blue</button>
+    <button class="show-box-btn-yellow" id="bg-yellow">Yellow</button>
+    <button class="show-box-btn-green" id="bg-green">Green</button>
+</div>
+  </div>
+  <!-- color -->
+   <div class="show-box-inside">
+      <h3>Text color change</h3>
+
+ <div class="show-box-button">
+    <button class="show-box-btn-red" style="padding: 25px; background-color: black;" id="color-black"></button>
+    <button class="show-box-btn-blue" style="padding: 25px; background-color: white;" id="color-white"></button>
+    <!-- <button class="show-box-btn-yellow" style="padding: 25px;" id="color-yellow"></button>
+    <button class="show-box-btn-green" style="padding: 25px;" id="color-green"></button> -->
+</div>
+  </div>
+<!-- text chnaage -->
+   <div class="show-box-inside">
+      <h3>Text change</h3>
+
+ <div class="show-box-button">
+    <button class="show-box-btn-red" style="background-color: black;" id="text-one">One</button>
+    <button class="show-box-btn-blue" style="background-color: black;" id="text-two">Two</button>
+    <button class="show-box-btn-yellow" style="background-color: black;" id="text-three">Three</button>
+    <button class="show-box-btn-green" style="background-color: black;" id="text-four">Four</button>
+</div>
+  </div>
+        </div>
+       </div>
+    </section>
+    <script src="./script.js"></script>
+</body>
+</html>
